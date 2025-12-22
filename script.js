@@ -1,5 +1,5 @@
 
-let tasks = [];
+let task = [];
 let currentFilter = "all";
 
 const taskList = document.getElementById("taskList");
@@ -214,6 +214,7 @@ window.onload = () => {
 document.querySelector("footer").style.position = "fixed";
 document.querySelector("footer").style.bottom = "0";
 footer.classList.add("sticky-footer");
+
 
 
 
