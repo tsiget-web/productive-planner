@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productive Planner Pro</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<!-- tsion -->
+<body>
+    <div id="app">
+        <h1>Productive Planner Pro</h1>
+        <div class="add-section">
+            <input id="searchInput" type="text" placeholder="Search tasks...">
+            <input id="newTaskInput" type="text" placeholder="Add new task...">
+            <!-- hermela -->
+            <input id="deadlineInput" type="datetime-local">
+            <button id="addBtn">Add</button>
+        </div>
+<!-- lensa -->
+        <p id="remainingCount">0 tasks remaining</p>
+
+        <div class="filters">
+            <button data-filter="all">All</button>
+            <button data-filter="active">Active</button>
+            <!-- betelhem -->
+            <button data-filter="completed">Completed</button>
+            <button data-filter="overdue">Overdue</button>
+        </div>
+        <!-- kalkidan -->
+
+        <label class="select-all">
+            <input type="checkbox" id="selectAll"> Select All
+        </label>
+
+        <ul id="taskList"></ul>
+    </div>
+    <!-- neima -->
+
+    <footer> copy right 2025 G.C. 
+        <p>1. Tsion Getachew &nbsp;&nbsp;
+            2. Lensa Tafese &nbsp;&nbsp;
+            3. Neima Taha &nbsp;&nbsp;
+            4. Kalkidan Eshetu&nbsp;&nbsp;
+            5. Bethelhem Miftah &nbsp;&nbsp;
+            6. Hermela Yeshitla
+</p> 
+    </footer>
+</body>
+</html>

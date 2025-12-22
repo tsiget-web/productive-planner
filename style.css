@@ -1,0 +1,138 @@
+/*tsion*/
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#app {
+    background: white;
+    padding: 20px;
+    width: 450px;
+    border-radius: 10px;
+    margin-bottom: 25%;
+}
+
+h1 {
+    text-align: center;
+    font-family: sans-serif;
+}
+/*kalkidan*/
+.add-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.filters{
+    display: flex;
+    flex-direction: row;
+    margin: 5% 0;
+}
+.filters button {
+    margin: 0 10px;
+    padding: 5px 25px;
+    
+}
+.filters button::after{
+    background-color:  rgb(79, 79, 124);
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+/*lensa*/
+
+
+
+.completed .desc {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.overdue-task .desc {
+    color: red;
+    font-weight: bold;
+}
+
+.edit-input {
+    width: 70%;
+}
+
+
+#addBtn{
+    max-width: 200px;
+    padding: 2%;
+    border-radius: 10px;
+    background-color: rgb(79, 79, 124);
+    color: white;
+    font-weight: bold;
+    margin-left: 25%;
+
+
+}
+#searchInput, #newTaskInput, #deadlineInput{
+    padding: 2%;
+    border-radius: 10px;
+    background-color: rgb(189, 186, 186);
+    max-width: 75%;
+    margin-left: 7%;
+}
+/*hermela*/
+.task {
+  grid-template-columns: auto 1fr auto 70px 40px;
+  gap: 10px;
+  border-bottom: 1px solid rgb(198, 173, 173);
+  display: flex;             
+  align-items: center;
+  justify-content: space-between;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.task span {
+  flex: 1; 
+}
+
+.task .edit{
+  text-align: center;
+  margin-left: auto;
+}
+/*neima*/
+
+.task .delete{
+    text-align: center;
+  margin-right: auto;
+  float: right;
+}
+.filters button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+/*betelhem*/
+.filters button.active {
+  background-color: rgb(79, 79, 124);  
+  color: white;
+  border-color: rgb(79, 79, 124);
+}
+.filters button:hover {
+  background-color: #e0e0e0;
+}
+
+footer{
+    position: sticky;
+    clear: both;
+    background-color:gray;
+    width: 100%;
+    text-align: center;
+}
