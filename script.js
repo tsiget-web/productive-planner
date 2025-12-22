@@ -1,4 +1,4 @@
-//tsion
+
 let tasks = [];
 let currentFilter = "all";
 
@@ -42,7 +42,7 @@ async function fetchInitialAPI() {
         deadline: null,
         notified: false
     }));
-    //betelhem
+    
 
     saveTasks();
     renderTasks();
@@ -80,7 +80,7 @@ function renderTasks() {
             <button class="edit">Edit</button>
             <button class="delete">X</button>
         `;
-//kalkidan
+
         
         li.querySelector(".toggle").onclick = () => {
             task.completed = !task.completed;
@@ -116,7 +116,7 @@ function renderTasks() {
 
     updateRemaining();
 }
-//neima
+
 
 
 function updateRemaining() {
@@ -136,7 +136,7 @@ addBtn.onclick = () => {
         deadline: deadlineInput.value ? new Date(deadlineInput.value) : null,
         notified: false
     });
-    //hermela
+    
 
     newTaskInput.value = "";
     deadlineInput.value = "";
@@ -179,7 +179,7 @@ selectAll.onchange = () => {
     saveTasks();
     renderTasks();
 };
-//lensa
+
 
 
 Notification.requestPermission();
@@ -214,4 +214,5 @@ window.onload = () => {
 document.querySelector("footer").style.position = "fixed";
 document.querySelector("footer").style.bottom = "0";
 footer.classList.add("sticky-footer");
+
 
